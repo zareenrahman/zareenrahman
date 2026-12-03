@@ -12,7 +12,9 @@ From Bangladesh 🇧🇩 to Finland 🇫🇮 to Norway 🇳🇴
 
 <img align="right" alt="Coding" width="220" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif">
 
-PhD Researcher in Computer Science at the Norwegian University of Science and Technology (NTNU), affiliated with SFI NorwAI and working in collaboration with Vend (FINN.no). I hold an MSc in Data Science from Tampere University, Finland.
+PhD Researcher in Computer Science at the Norwegian University of Science and Technology (NTNU), affiliated with SFI NorwAI and working in collaboration with Vend (FINN.no). 
+
+I hold an MSc in Data Science from Tampere University, Finland.
 
 Can two equally qualified people receive very different job recommendations? How do we measure fairness? And can we make recommendations fairer without compromising their quality?
 
