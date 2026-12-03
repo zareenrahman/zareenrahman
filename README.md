@@ -10,7 +10,9 @@ From Bangladesh 🇧🇩 to Finland 🇫🇮 to Norway 🇳🇴
 
 ## About me
 
-PhD Researcher in Computer Science at the Norwegian University of Science and Technology (NTNU), affiliated with SFI NorwAI and working in collaboration with Vend (FINN.no), hold an MSc in Data Science from Tampere University, Finland.
+<img align="right" alt="Coding" width="220" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif">
+
+PhD Researcher in Computer Science at the Norwegian University of Science and Technology (NTNU), affiliated with SFI NorwAI and working in collaboration with Vend (FINN.no). I hold an MSc in Data Science from Tampere University, Finland.
 
 Can two equally qualified people receive very different job recommendations? How do we measure fairness? And can we make recommendations fairer without compromising their quality?
 
@@ -36,7 +38,8 @@ These are some of the questions I am exploring during my PhD.
 - Not always confident, but never afraid to dream big.
 - Feel free to start a conversation. I probably won't start it first.
 
-## Tech Stack
+<details>
+<summary> My Tech Stack</summary>
 
 ### Programming & Data Science
 
@@ -69,11 +72,11 @@ These are some of the questions I am exploring during my PhD.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
+</details>
+
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zareenrahman/)
-
-📍 Trondheim, Norway
 
 ## GitHub Stats
 
@@ -91,4 +94,4 @@ These are some of the questions I am exploring during my PhD.
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=zareenrahman&icon=0&color=0)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=zareenrahman&label=Profile%20views&color=0e75b6&style=flat)
