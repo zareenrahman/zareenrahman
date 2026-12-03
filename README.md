@@ -1,4 +1,4 @@
-<h1 align="center">Hello there 👋, I'm Zareen Rahman!</h1>
+<h1 align="center">Hello there, I'm Zareen Rahman!</h1>
 
 <h3 align="center">
 A head full of questions | A heart full of dreams | A soft spot for good food
@@ -8,7 +8,7 @@ A head full of questions | A heart full of dreams | A soft spot for good food
 From Bangladesh 🇧🇩 to Finland 🇫🇮 to Norway 🇳🇴
 </p>
 
-## 🎓 About me
+## About me
 
 PhD Researcher in Computer Science at the Norwegian University of Science and Technology (NTNU), affiliated with SFI NorwAI and working in collaboration with Vend (FINN.no), hold an MSc in Data Science from Tampere University, Finland.
 
@@ -16,7 +16,7 @@ Can two equally qualified people receive very different job recommendations? How
 
 These are some of the questions I am exploring during my PhD.
 
-## 🔍 Research Interests
+## Research Interests
 
 - Algorithmic Fairness
 - Recommender Systems
@@ -25,7 +25,7 @@ These are some of the questions I am exploring during my PhD.
 - Natural Language Processing
 - Information Retrieval
 
-## ✨ A little more about me
+## A little more about me
 
 - My curiosity has a much longer attention span than I do.
 - A successful run after hours of debugging deserves a celebration.
@@ -36,7 +36,7 @@ These are some of the questions I am exploring during my PhD.
 - Not always confident, but never afraid to dream big.
 - Feel free to start a conversation. I probably won't start it first.
 
-## 💻 Tech Stack
+## Tech Stack
 
 ### Programming & Data Science
 
@@ -69,17 +69,25 @@ These are some of the questions I am exploring during my PhD.
 ![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-## 🌐 Connect with me
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zareenrahman/)
 
 📍 Trondheim, Norway
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=zareenrahman&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=zareenrahman&theme=codeSTACKr&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zareenrahman&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=zareenrahman&theme=codeSTACKr&show_icons=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=zareenrahman&theme=codeSTACKr&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zareenrahman&theme=codeSTACKr&hide_border=true&layout=compact" />
+</p>
 
 ---
 
